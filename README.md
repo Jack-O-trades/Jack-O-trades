@@ -1,91 +1,48 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E96443,50:904E95,100:2E1437&height=250&section=header&text=Welcome%20to%20My%20World!&fontSize=70&fontAlignY=35&desc=I'm%20Omm%20Prakash%20Rout,%20an%20Aspiring%20Web%20Developer&descAlignY=55&descAlign=50&fontColor=FFFFFF" alt="header banner" width="100%" />
-</div>
-
-<!-- Typing Greeting -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Passionate+Student;Aspiring+Web+Developer;Cloud+Enthusiast;Always+Learning" alt="Typing SVG" />
-  </a>
-</div>
-
-<br>
-
-<!-- Pokemon Speech Bubble -->
-<table align="center">
-  <tr>
-    <td align="center" width="200">
-      <img src="https://raw.githubusercontent.com/Jack-O-trades/Jack-O-trades/main/pics/pikachucookie.gif" width="120" alt="Pikachu" />
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/💬_About_Me-282a36?style=for-the-badge" alt="About Me" /><br>
-      <samp>
-        🚀 <b>Ello Ello Omm Prakash here !!</b> a passionate student & aspiring web developer.<br>
-        ☁️ Cloud Enthusiast with mastery over Render, Vercel, Railway & Docker.<br>
-        🛠️ Full-stack tinkerer — Django, React, Node.js, and beyond.<br>
-        🗄️ Database wrangler — MongoDB, PostgreSQL, MySQL, Firebase, Supabase.<br>
-        🎯 Always shipping, always learning.
-      </samp>
-    </td>
-  </tr>
-</table>
-
-<br>
+## Profile snapshot
 
 <div align="center">
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jack-O-trades&theme=dark&hide_border=false" height="150" alt="GitHub Streak" />
-</div>
-
-<br>
-
-### 🛠️ Tech Stack & Skills
 
 <p align="center">
-  <!-- Languages & Frameworks -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react,django,python,java&perline=8" alt="Languages and Frameworks" />
-  </a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jack-o-trades"><img src="https://www.gitskins.com/api/section/hero?username=jack-o-trades&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126707997%3Fu%3Dd22e13a1a3ef6e96c7bed34633c9d2f545df9438%26v%3D4" alt="jack-o-trades hero visual" /></a>
 </p>
 
-<p align="center">
-  <!-- Databases -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongo,postgres,sqlite,mysql,supabase,firebase&perline=8" alt="Databases" />
-  </a>
-</p>
+<p><b>Frontend or full-stack engineer</b></p>
 
-<p align="center">
-  <!-- Cloud & Deployment -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vercel,docker&perline=8" alt="Cloud and Deployment" />
-  </a>
-  <br>
-  <img src="https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/NeonDB-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="NeonDB" />
-</p>
-
-<br>
-
-### ⚡ Contact Me
-<div align="center">
-  <a href="https://www.instagram.com/ommprout_/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://discord.com/users/769262481763336232" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/omm-prakash-rout/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
 </div>
 
-<br>
+## About
 
-### 🐍 Contribution Activity
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Jack-O-trades/Jack-O-trades/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
-</div>
+> Just a guy working on some codes
 
+- 📍 Based in **Odisha,India**
+- 👥 **18** followers · **29** following
+
+*Small, useful work over vague claims.*
+
+## Core toolkit
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=jack-o-trades&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126707997%3Fu%3Dd22e13a1a3ef6e96c7bed34633c9d2f545df9438%26v%3D4" alt="jack-o-trades stack visual" />
+</p>
+
+## Selected work
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=jack-o-trades&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126707997%3Fu%3Dd22e13a1a3ef6e96c7bed34633c9d2f545df9438%26v%3D4" alt="jack-o-trades projects visual" />
+</p>
+
+## Let’s connect
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=jack-o-trades&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126707997%3Fu%3Dd22e13a1a3ef6e96c7bed34633c9d2f545df9438%26v%3D4" alt="jack-o-trades social visual" />
+</p>
+
+<a href="https://github.com/jack-o-trades">GitHub</a>
+
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jack-o-trades&theme=satan" alt="jack-o-trades contribution activity" />
+</p>
+
+<p align="center"><sub>Omm Prakash Rout · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jack-o-trades">GitSkins</a></sub></p>
