@@ -1,7 +1,7 @@
 <!-- ================= HERO SECTION ================= -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=FF7849&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Omm+Prakash+Rout+%F0%9F%91%8B;Full-Stack+Developer+%7C+Backend+Enthusiast;Hackathon+Builder+%7C+Problem+Solver;Building+Things+That+Actually+Matter." alt="Typing SVG" />
+<img src="./assets/hero-banner.svg" alt="Omm Prakash Rout — Full-Stack Developer" width="100%" />
 
 <p>
   <a href="https://github.com/Jack-O-trades"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
