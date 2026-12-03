@@ -1,0 +1,140 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="55%" stop-color="#111622" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <radialGradient id="emberGlow" cx="78%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF7849" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#FF7849" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF7849" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF7849" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FF7849" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#FFE5DC" />
+      <stop offset="100%" stop-color="#FF7849" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="1000" height="260" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.82); }
+    }
+    @keyframes scanMove {
+      0% { transform: translateX(-320px); }
+      100% { transform: translateX(1020px); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); opacity: 0.45; }
+      50% { transform: translateY(-10px); opacity: 0.9; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes barPulse1 { 0%, 100% { height: 10px; y: 20px; } 50% { height: 24px; y: 6px; } }
+    @keyframes barPulse2 { 0%, 100% { height: 22px; y: 8px; } 50% { height: 12px; y: 18px; } }
+    @keyframes barPulse3 { 0%, 100% { height: 14px; y: 16px; } 50% { height: 26px; y: 4px; } }
+    @keyframes barPulse4 { 0%, 100% { height: 26px; y: 4px; } 50% { height: 10px; y: 20px; } }
+
+    .status-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+    .scan-line { animation: scanMove 6.5s linear infinite; }
+    .particle-1 { animation: floatSlow 4.2s ease-in-out infinite; }
+    .particle-2 { animation: floatSlow 5.5s ease-in-out 1.2s infinite; }
+    .particle-3 { animation: floatSlow 3.8s ease-in-out 0.6s infinite; }
+    .cursor { animation: blinkCursor 1s steps(1) infinite; }
+    .b1 { animation: barPulse1 1.6s ease-in-out infinite; }
+    .b2 { animation: barPulse2 1.9s ease-in-out infinite; }
+    .b3 { animation: barPulse3 1.4s ease-in-out infinite; }
+    .b4 { animation: barPulse4 2.1s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1000" height="260" fill="url(#bg)" />
+    <rect width="1000" height="260" fill="url(#grid)" />
+    <rect width="1000" height="260" fill="url(#emberGlow)" />
+
+    
+    <rect class="scan-line" x="0" y="0" width="300" height="2" fill="url(#scanGrad)" />
+
+    
+    <circle class="particle-1" cx="690" cy="70" r="2.5" fill="#FF7849" />
+    <circle class="particle-2" cx="840" cy="195" r="2" fill="#FF7849" />
+    <circle class="particle-3" cx="930" cy="85" r="3" fill="#FFA07A" />
+
+    
+    <circle cx="36" cy="30" r="5.5" fill="#FF5F56" />
+    <circle cx="56" cy="30" r="5.5" fill="#FFBD2E" />
+    <circle cx="76" cy="30" r="5.5" fill="#27C93F" />
+    <text x="100" y="34" fill="#8B949E" font-size="12" class="mono">~/jack-o-trades/profile.sh</text>
+
+    
+    <rect x="748" y="18" width="218" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <circle class="status-dot" cx="764" cy="30" r="4" fill="#3FB950" />
+    <text x="776" y="34" fill="#C9D1D9" font-size="11" font-weight="600" class="mono">OPEN TO COLLAB &amp; ROLES</text>
+
+    
+    <text x="36" y="88" fill="#FF7849" font-size="13" font-weight="600" letter-spacing="2" class="mono">&gt; HELLO_WORLD</text>
+    <text x="36" y="136" fill="url(#nameGrad)" font-size="44" font-weight="800" letter-spacing="-0.5" class="sans">Omm Prakash Rout</text>
+
+    
+    <text x="36" y="172" fill="#C9D1D9" font-size="16" class="mono">Full-Stack Developer • Backend &amp; Cloud • System Design</text>
+    <rect class="cursor" x="562" y="157" width="9" height="18" fill="#FF7849" />
+
+    
+    <text x="36" y="220" fill="#8B949E" font-size="13" class="mono">⚡ Building things that actually matter — 15+ Hackathons Shipped</text>
+
+    
+    <rect x="688" y="74" width="278" height="154" rx="10" fill="#161B22" fill-opacity="0.82" stroke="#30363D" stroke-width="1" />
+    <line x1="688" y1="106" x2="966" y2="106" stroke="#30363D" stroke-width="1" />
+
+    <text x="704" y="95" fill="#FF7849" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">SYSTEM // TELEMETRY</text>
+
+    
+    <g transform="translate(918, 76)">
+      <rect class="b1" x="0" y="16" width="4" height="10" rx="2" fill="#FF7849" />
+      <rect class="b2" x="8" y="8" width="4" height="18" rx="2" fill="#FF7849" />
+      <rect class="b3" x="16" y="12" width="4" height="14" rx="2" fill="#FF7849" />
+      <rect class="b4" x="24" y="6" width="4" height="20" rx="2" fill="#FF7849" />
+    </g>
+
+    
+    <text x="704" y="132" fill="#8B949E" font-size="12" class="mono">ACTIVE  :</text>
+    <text x="778" y="132" fill="#E6EDF3" font-size="12" font-weight="600" class="mono">HazardLens PWA</text>
+
+    <text x="704" y="158" fill="#8B949E" font-size="12" class="mono">AWARD   :</text>
+    <text x="778" y="158" fill="#FF7849" font-size="12" font-weight="600" class="mono">NIRMAN '26 (2nd)</text>
+
+    <text x="704" y="184" fill="#8B949E" font-size="12" class="mono">FOCUS   :</text>
+    <text x="778" y="184" fill="#E6EDF3" font-size="12" font-weight="600" class="mono">Backend + Cloud</text>
+
+    <text x="704" y="210" fill="#8B949E" font-size="12" class="mono">HANDLE  :</text>
+    <text x="778" y="210" fill="#C9D1D9" font-size="12" class="mono">@Jack-O-trades</text>
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="999" height="259" rx="14" stroke="#30363D" stroke-width="1" />
+</svg>
