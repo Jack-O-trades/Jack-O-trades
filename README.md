@@ -104,14 +104,22 @@
 # 📈 Contribution Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jack-O-trades&theme=redical&hide_border=true&area=true" width="100%" />
-
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Jack-O-trades&theme=redical&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </div>
 
 ---
 
 <div align="center">
+
+### ⚡ Useful Work Over False Claims.
+
+*Keep building. Keep learning. Keep shipping.*
+
+</div>
 
 ### ⚡ Useful Work Over False Claims.
 
